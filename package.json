@@ -29,7 +29,7 @@
     "oxlint-tsgolint": "^7.0.2009",
     "playwright": "^1.65.1",
     "typescript": "~6.0.3",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   },
   "engines": {
     "node": ">=26.13.1 <27",
