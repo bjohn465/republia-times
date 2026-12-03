@@ -1,4 +1,5 @@
 import { type Handle, on } from 'remix/component'
+import { type NewsItem, mockNewsItem } from './news-item.ts'
 import { Layout } from '../../ui/app-shell.tsx'
 
 export function WorkPage(handle: Handle) {
@@ -56,13 +57,3 @@ export function WorkPage(handle: Handle) {
 		</Layout>
 	)
 }
-
-interface NewsItem {
-	readonly blurbText: string
-	readonly articleText: string
-}
-
-const mockNewsItem = Object.freeze({
-	blurbText: 'This is a test news item blurb',
-	articleText: 'Only a test',
-}) satisfies NewsItem
